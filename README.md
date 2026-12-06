@@ -1,16 +1,95 @@
-# React + Vite
+# UrbanVision – AI-Powered Urban Intelligence Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**SIH26124 | Smart Automation**
 
-Currently, two official plugins are available:
+## Overview
+UrbanVision is an AI-powered urban monitoring platform that uses public transport buses as mobile sensing units to identify road conditions, traffic congestion and potential safety hazards. It provides a centralized dashboard for monitoring incidents, visualizing affected locations and analysing urban data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Problem Statement
+Traditional urban monitoring relies on fixed CCTV cameras, manual road inspections and citizen complaints. These methods can delay the identification of road damage, traffic congestion and unsafe road conditions.
 
-## React Compiler
+UrbanVision aims to use bus-mounted cameras and intelligent data analysis to improve urban monitoring and support faster decision-making by city authorities.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
 
-## Expanding the ESLint configuration
+- **Dashboard:** Displays incident statistics, severity distribution and recent reports.
+- **Live Detection:** Supports road image and video uploads for inspection.
+- **Incident Management:** Allows users to view, search, filter, update and delete incident records.
+- **Live City Operations:** Provides map-based visualization of bus locations, routes and reported incidents.
+- **Fleet Monitoring:** Displays bus details, locations, routes and estimated arrival information.
+- **Analytics:** Visualizes incident categories, severity and available urban monitoring statistics.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technology Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+- CSV Dataset
+- Leaflet / React Leaflet (if integrated)
+
+## Project Structure
+
+```text
+UrbanVision/
+├── public/
+├── src/
+│   ├── data/
+│   │   └── road_incidents.csv
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone <your-github-repository-url>
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd urbanvision
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in the terminal.
+
+## Current Prototype Status
+
+The current prototype includes an interactive dashboard, media upload interface, incident management, sample incident dataset, fleet monitoring interface, map-based visualization and basic analytics.
+
+AI-based automatic road damage detection, real-time vehicle tracking, advanced traffic analysis and number plate recognition are planned enhancements.
+
+**Note:** Sample incident and fleet information is used for demonstration and does not represent verified live city data.
+
+## Future Enhancements
+
+- Integration of YOLO for automated road damage and vehicle detection.
+- OpenCV-based video processing.
+- Vehicle classification and traffic density estimation.
+- Pedestrian safety monitoring.
+- Number plate recognition.
+- Real-time GPS-based fleet tracking.
+- Traffic congestion heatmaps and advanced analytics.
+- Backend and database integration for persistent data storage.
+
+## Objective
+
+To develop a centralized urban intelligence platform that uses public transport fleets to improve road monitoring, traffic management and public safety.
