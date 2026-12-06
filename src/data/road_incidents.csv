@@ -1,0 +1,13 @@
+id,type,location,severity,status,time,confidence,busId,lat,lng
+INC-1001,Pothole,MG Road,High,Pending,10:42 AM,94,BUS-101,12.9758,77.6068
+INC-1002,Road Crack,Indiranagar,Low,Resolved,10:28 AM,88,BUS-102,12.9784,77.6408
+INC-1003,Damaged Signboard,Whitefield,Medium,In Progress,10:08 AM,91,BUS-104,12.9698,77.7499
+INC-1004,Pothole,Silk Board,High,In Progress,9:58 AM,97,BUS-101,12.9177,77.6233
+INC-1005,Traffic Congestion,Hebbal,Medium,Pending,9:45 AM,89,BUS-105,13.0358,77.5970
+INC-1006,Road Crack,Jayanagar,Low,Resolved,9:32 AM,85,BUS-102,12.9250,77.5838
+INC-1007,Waterlogging,Electronic City,High,Pending,9:20 AM,93,BUS-103,12.8456,77.6603
+INC-1008,Pothole,Marathahalli,Medium,In Progress,9:12 AM,92,BUS-104,12.9591,77.6971
+INC-109,Traffic Congestion,Mysore Road,Medium,Pending,8:40 AM,90,BUS-101,12.9460,77.5300
+INC-1010,Pothole,Banashankari,High,Pending,8:25 AM,98,BUS-102,12.9250,77.5650
+INC-1011,Road Crack,Rajajinagar,Low,Resolved,8:10 AM,84,BUS-103,13.0100,77.5550
+INC-1012,Waterlogging,Yelahanka,Medium,In Progress,7:55 AM,87,BUS-104,13.1007,77.5963
